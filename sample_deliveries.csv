@@ -1,0 +1,6 @@
+delivery_id,destination,deadline,service_time
+D1,Mall,10,2
+D2,Hospital,15,3
+D3,School,8,2
+D4,Airport,20,2
+D5,Market,13,2
